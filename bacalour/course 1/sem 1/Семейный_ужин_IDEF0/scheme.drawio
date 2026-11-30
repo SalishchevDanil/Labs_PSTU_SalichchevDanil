@@ -1,0 +1,366 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="Parent Blocks" id="_S9XtUjSciYmdVvCcUFq">
+    <mxGraphModel dx="1187" dy="1162" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gsqx18-4czoJbXPtaQ50-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Приготовить рис (залитый кетчупом) с сосисками" vertex="1">
+          <mxGeometry height="60" width="160" x="334" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ингредиенты" vertex="1">
+          <mxGeometry height="30" width="80" x="240" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="gsqx18-4czoJbXPtaQ50-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="414" y="600" as="sourcePoint" />
+            <mxPoint x="430" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Член семьи" vertex="1">
+          <mxGeometry height="30" width="76" x="376" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="gsqx18-4czoJbXPtaQ50-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="495" as="sourcePoint" />
+            <mxPoint x="240" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="gsqx18-4czoJbXPtaQ50-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="465" as="sourcePoint" />
+            <mxPoint x="440" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Посуда" vertex="1">
+          <mxGeometry height="30" width="60" x="250" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-12" edge="1" parent="1" source="gsqx18-4czoJbXPtaQ50-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="520" as="sourcePoint" />
+            <mxPoint x="560" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gsqx18-4czoJbXPtaQ50-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Готовое&lt;div&gt;блюдо&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="560" y="465" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="-WaldVYrzZpwycBLfmv-" name="First Children Blocks">
+    <mxGraphModel dx="1637" dy="846" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ингредиенты" vertex="1">
+          <mxGeometry height="30" width="80" x="126" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="S9mRuJlZGgFEoT-On7q7-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="550" as="sourcePoint" />
+            <mxPoint x="318" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Член семьи" vertex="1">
+          <mxGeometry height="30" width="76" x="274" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="126" y="330" as="sourcePoint" />
+            <mxPoint x="220" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="126" y="305" as="sourcePoint" />
+            <mxPoint x="220" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Посуда" vertex="1">
+          <mxGeometry height="30" width="60" x="126" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="534" y="390" as="sourcePoint" />
+            <mxPoint x="600" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Готовое&lt;div&gt;блюдо&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="600" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Сварить макароны" vertex="1">
+          <mxGeometry height="40" width="120" x="220" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Пожарить макароны&lt;div&gt;с тушенкой&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="414" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-12" edge="1" parent="1" source="S9mRuJlZGgFEoT-On7q7-10" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="S9mRuJlZGgFEoT-On7q7-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="320" />
+              <mxPoint x="380" y="375" />
+            </Array>
+            <mxPoint x="350" y="240" as="sourcePoint" />
+            <mxPoint x="400" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Макароны" vertex="1">
+          <mxGeometry height="30" width="70" x="350" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="S9mRuJlZGgFEoT-On7q7-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="405" />
+            </Array>
+            <mxPoint x="190" y="330" as="sourcePoint" />
+            <mxPoint x="240" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S9mRuJlZGgFEoT-On7q7-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="S9mRuJlZGgFEoT-On7q7-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="474" y="480" />
+            </Array>
+            <mxPoint x="310" y="480" as="sourcePoint" />
+            <mxPoint x="500" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="4z_RjrrhXRJ2eBAj2ur_" name="Second Children Blocks">
+    <mxGraphModel dx="1637" dy="846" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ингредиенты" vertex="1">
+          <mxGeometry height="30" width="80" x="50" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="203.5" y="570" as="sourcePoint" />
+            <mxPoint x="203.5" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Член семьи" vertex="1">
+          <mxGeometry height="30" width="76" x="166" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="330" as="sourcePoint" />
+            <mxPoint x="144" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Посуда" vertex="1">
+          <mxGeometry height="30" width="60" x="50" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Поставить воду в&lt;div&gt;кастрюле на&lt;/div&gt;&lt;div&gt;огонь&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="144" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Положить макароны&lt;div&gt;в кастрюлю&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="356" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-14" edge="1" parent="1" source="hZjp9mFkX-GVxLY1x5Ie-11" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="hZjp9mFkX-GVxLY1x5Ie-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="330" />
+              <mxPoint x="320" y="375" />
+            </Array>
+            <mxPoint x="350" y="250" as="sourcePoint" />
+            <mxPoint x="400" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Кипячёная&lt;div&gt;вода&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="70" x="280" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="hZjp9mFkX-GVxLY1x5Ie-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="405" as="sourcePoint" />
+            <mxPoint x="160" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="hZjp9mFkX-GVxLY1x5Ie-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="204" y="220" as="sourcePoint" />
+            <mxPoint x="320" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Включить средний или сильный огонь" vertex="1">
+          <mxGeometry height="40" width="120" x="144" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="hZjp9mFkX-GVxLY1x5Ie-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="416" y="500" />
+            </Array>
+            <mxPoint x="200" y="500" as="sourcePoint" />
+            <mxPoint x="390" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="hZjp9mFkX-GVxLY1x5Ie-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="416" y="280" as="sourcePoint" />
+            <mxPoint x="450" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ждать 8-10 минут" vertex="1">
+          <mxGeometry height="40" width="90" x="371" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Слить воду" vertex="1">
+          <mxGeometry height="60" width="120" x="560" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-24" edge="1" parent="1" source="hZjp9mFkX-GVxLY1x5Ie-12" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="hZjp9mFkX-GVxLY1x5Ie-23" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="390" />
+              <mxPoint x="520" y="450" />
+            </Array>
+            <mxPoint x="470" y="560" as="sourcePoint" />
+            <mxPoint x="520" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Кастрюля с макаронами" vertex="1">
+          <mxGeometry height="40" width="90" x="480" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-27" edge="1" parent="1" source="hZjp9mFkX-GVxLY1x5Ie-23" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="610" y="630" as="sourcePoint" />
+            <mxPoint x="800" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Готовые макароны" vertex="1">
+          <mxGeometry height="35" width="80" x="690" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="hZjp9mFkX-GVxLY1x5Ie-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="hZjp9mFkX-GVxLY1x5Ie-23" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="500" />
+            </Array>
+            <mxPoint x="410" y="500" as="sourcePoint" />
+            <mxPoint x="490" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="m_aTgdl3T7t9twj_S8qe" name="Third Children Blocks">
+    <mxGraphModel dx="1637" dy="846" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ex35BOg_10Giz9lhoNTA-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Член семьи" vertex="1">
+          <mxGeometry height="30" width="76" x="350" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="390" as="sourcePoint" />
+            <mxPoint x="184" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Посуда" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="515" as="sourcePoint" />
+            <mxPoint x="736" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Готовое&lt;div&gt;блюдо&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="736" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Макароны" vertex="1">
+          <mxGeometry height="30" width="70" x="90" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="384" y="700" as="sourcePoint" />
+            <mxPoint x="422" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="533" as="sourcePoint" />
+            <mxPoint x="210" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Достать сковороду" vertex="1">
+          <mxGeometry height="60" width="120" x="184" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Поджарить тушенку" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Пожарить тушенку вместе с макаронами" vertex="1">
+          <mxGeometry height="70" width="140" x="530" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="465" as="sourcePoint" />
+            <mxPoint x="140" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ингредиенты" vertex="1">
+          <mxGeometry height="30" width="90" x="90" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-37" edge="1" parent="1" source="ex35BOg_10Giz9lhoNTA-32" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="390" />
+              <mxPoint x="330" y="435" />
+            </Array>
+            <mxPoint x="410" y="290" as="sourcePoint" />
+            <mxPoint x="460" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сковорода" vertex="1">
+          <mxGeometry height="30" width="70" x="310" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="На среднем огне" vertex="1">
+          <mxGeometry height="40" width="76" x="380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-40" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="414" y="330" as="sourcePoint" />
+            <mxPoint x="230" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-41" edge="1" parent="1" source="ex35BOg_10Giz9lhoNTA-33" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="ex35BOg_10Giz9lhoNTA-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="450" />
+              <mxPoint x="500" y="498" />
+            </Array>
+            <mxPoint x="340" y="630" as="sourcePoint" />
+            <mxPoint x="390" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-42" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="244" y="630" />
+            </Array>
+            <mxPoint x="390" y="630" as="sourcePoint" />
+            <mxPoint x="290" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-43" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="630" />
+            </Array>
+            <mxPoint x="380" y="630" as="sourcePoint" />
+            <mxPoint x="370" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="На среднем или малом огне" vertex="1">
+          <mxGeometry height="40" width="110" x="545" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ex35BOg_10Giz9lhoNTA-45" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ex35BOg_10Giz9lhoNTA-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="370" as="sourcePoint" />
+            <mxPoint x="710" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
