@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="All" id="6Z6XHphjj0tbkL-8jvzs">
-    <mxGraphModel dx="5161" dy="5052" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="824" dy="807" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -407,16 +407,16 @@
           <mxGeometry height="60" width="340" x="2080" y="340" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-127" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="head = temp-&gt;next;" vertex="1">
-          <mxGeometry height="40" width="240" x="1600" y="380" as="geometry" />
+          <mxGeometry height="40" width="240" x="1650" y="380" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-128" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="prev-&gt;next = temp-&gt;next;" vertex="1">
-          <mxGeometry height="40" width="240" x="2550" y="350" as="geometry" />
+          <mxGeometry height="40" width="240" x="2560" y="380" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-129" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (temp == tail)" vertex="1">
           <mxGeometry height="60" width="340" x="1980" y="470" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-130" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="tail = prev;" vertex="1">
-          <mxGeometry height="40" width="240" x="1600" y="530" as="geometry" />
+          <mxGeometry height="40" width="240" x="1650" y="530" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-131" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="delete temp;" vertex="1">
           <mxGeometry height="40" width="340" x="1980" y="620" as="geometry" />
@@ -474,11 +474,11 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-147" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-124">
-          <mxGeometry relative="1" x="-0.6551" as="geometry">
+          <mxGeometry relative="1" x="-0.641" as="geometry">
             <Array as="points">
               <mxPoint x="3115" y="350" />
-              <mxPoint x="3070" y="350" />
-              <mxPoint x="3070" y="870" />
+              <mxPoint x="3130" y="350" />
+              <mxPoint x="3130" y="870" />
               <mxPoint x="1600" y="870" />
               <mxPoint x="1600" y="200" />
               <mxPoint x="2360" y="200" />
@@ -486,19 +486,20 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-148" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.483;entryY=-0.03;entryDx=0;entryDy=0;entryPerimeter=0;" target="52Cap860HpASKxSX78Sc-127" value="1">
-          <mxGeometry relative="1" x="-0.3289" as="geometry">
+          <mxGeometry relative="1" x="-0.1205" as="geometry">
             <Array as="points">
-              <mxPoint x="1715.9" y="370" />
+              <mxPoint x="1765.9" y="370" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="52Cap860HpASKxSX78Sc-149" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-128" value="0">
-          <mxGeometry relative="1" x="-0.7907" as="geometry" />
+        <mxCell id="52Cap860HpASKxSX78Sc-149" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-128" value="0">
+          <mxGeometry relative="1" x="-0.8667" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-150" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-127" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-129">
-          <mxGeometry relative="1" x="-0.3704" as="geometry">
+          <mxGeometry relative="1" x="-0.6133" as="geometry">
             <Array as="points">
-              <mxPoint x="1720" y="440" />
+              <mxPoint x="1760" y="420" />
+              <mxPoint x="1760" y="440" />
               <mxPoint x="2150" y="440" />
             </Array>
           </mxGeometry>
@@ -524,11 +525,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-154" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-131">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1720" y="640" />
-            </Array>
-          </mxGeometry>
+          <mxGeometry relative="1" x="-0.3571" as="geometry" />
         </mxCell>
         <mxCell id="52Cap860HpASKxSX78Sc-155" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-131" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-132">
           <mxGeometry relative="1" as="geometry" />
