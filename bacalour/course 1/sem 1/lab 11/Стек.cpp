@@ -1,0 +1,193 @@
+
+#include <iostream>
+#include <string>
+#include <cstring>
+#include <fstream>
+using namespace std;
+
+struct Node {
+    char* data;
+    Node* next;
+
+    Node(const char* value) {
+        data = new char[strlen(value) + 1];
+        strcpy(data, value);
+        next = nullptr;
+    }
+
+    ~Node() {
+        delete[] data;
+    }
+};
+
+struct Stack {
+    Node* head = nullptr;
+    int size = 0;
+
+    void push(const char* value) {
+        Node* temp = new Node(value);
+        temp->next = head;
+        head = temp;
+        ++size;
+    }
+
+    void pop() {
+        if (head == nullptr) return;
+
+        Node* temp = head;
+        head = head->next;
+        delete temp;
+        --size;
+    }
+
+    void deleteKey(const char* key) {
+        Stack temp;
+        bool found = false;
+
+        while (head != nullptr) {
+            if (!found && strcmp(head->data, key) == 0) {
+                pop();
+                found = true;
+            }
+            else {
+                temp.push(head->data);
+                pop();
+            }
+        }
+
+        while (temp.head != nullptr) {
+            push(temp.head->data);
+            temp.pop();
+        }
+
+        if (found) cout << "Элемент удален." << endl;
+        else cout << "Элемент не найден." << endl;
+    }
+
+    void addKFront(int k) {
+        string* values = new string[k];
+
+        for (int i = 0; i < k; ++i) {
+            cout << "Элемент " << i + 1 << ": ";
+            getline(cin >> ws, values[i]);
+        }
+
+        for (int i = k - 1; i >= 0; --i)
+            push(values[i].c_str());
+
+        delete[] values;
+    }
+
+    void addKBack(int k) {
+        string* values = new string[k];
+
+        for (int i = 0; i < k; ++i) {
+            cout << "Элемент " << i + 1 << ": ";
+            getline(cin >> ws, values[i]);
+        }
+
+        string* old = new string[size];
+        int n = 0;
+
+        while (head != nullptr) {
+            old[n++] = head->data;
+            pop();
+        }
+
+        for (int i = k - 1; i >= 0; --i)
+            push(values[i].c_str());
+
+        for (int i = n - 1; i >= 0; --i)
+            push(old[i].c_str());
+
+        delete[] old;
+        delete[] values;
+    }
+
+    void show() {
+        Node* temp = head;
+        cout << "Вершина -> ";
+
+        while (temp != nullptr) {
+            cout << temp->data << " -> ";
+            temp = temp->next;
+        }
+
+        cout << "NULL" << endl;
+    }
+
+    void save() {
+        ofstream file("list.txt");
+        for (Node* temp = head; temp != nullptr; temp = temp->next)
+            file << temp->data << endl;
+        file.close();
+    }
+
+    void clear() {
+        while (head != nullptr)
+            pop();
+    }
+
+    void load() {
+        ifstream file("list.txt");
+        string value;
+
+        while (getline(file, value))
+            push(value.c_str());
+
+        file.close();
+    }
+
+    ~Stack() {
+        clear();
+    }
+};
+
+int main() {
+    setlocale(LC_ALL, ".65001");
+
+    Stack s;
+    int n, k;
+    string value, key;
+
+    cout << "Количество элементов: ";
+    cin >> n;
+
+    for (int i = 0; i < n; ++i) {
+        cout << "Введите строку: ";
+        getline(cin >> ws, value);
+        s.push(value.c_str());
+    }
+
+    cout << "\nИсходный стек: ";
+    s.show();
+
+    cout << "\nКлюч для удаления: ";
+    getline(cin >> ws, key);
+    s.deleteKey(key.c_str());
+
+    cout << "\nСколько элементов добавить в начало? ";
+    cin >> k;
+    s.addKFront(k);
+
+    cout << "\nСколько элементов добавить в конец? ";
+    cin >> k;
+    s.addKBack(k);
+
+    cout << "\nИтоговый стек: ";
+    s.show();
+
+    s.save();
+    cout << "\nСтек сохранен в файл." << endl;
+
+    s.clear();
+    cout << "После очистки: ";
+    s.show();
+
+    s.load();
+    cout << "После восстановления: ";
+    s.show();
+
+    s.clear();
+    return 0;
+}

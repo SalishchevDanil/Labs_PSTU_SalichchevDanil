@@ -1,0 +1,950 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="All" id="6Z6XHphjj0tbkL-8jvzs">
+    <mxGraphModel dx="5161" dy="5052" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="52Cap860HpASKxSX78Sc-2" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="main()" vertex="1">
+          <mxGeometry height="40" width="240" x="130" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-3" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="setlocale(LC_ALL, &quot;.65001&quot;);" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-4" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="List list;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-5" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="int n, k;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-6" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="string value, key;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-7" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;Количество элементов: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-8" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cin &gt;&gt; n;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-9" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="for (int i = 0; i &lt; n; ++i)" vertex="1">
+          <mxGeometry height="60" width="340" x="80" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-10" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;Введите строку: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-11" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="getline(cin &gt;&gt; ws, value);" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-12" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.pushback(value.c_str());" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-13" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;\nИсходный список: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-14" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.show();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-15" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;\nКлюч для удаления: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-16" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="getline(cin &gt;&gt; ws, key);" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-17" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.deleteKey(key.c_str());" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-18" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;\nСколько элементов добавить в начало? &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-19" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cin &gt;&gt; k;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-20" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.addKFront(k);" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-21" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;\nСколько элементов добавить в конец? &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-22" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cin &gt;&gt; k;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-23" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.addKBack(k);" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-24" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;\nИтоговый список: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-25" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.show();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-26" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.save();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-27" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;\nСписок сохранен.&quot; &lt;&lt; endl;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-28" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.clear();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-29" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;После очистки: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1450" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-30" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.show();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-31" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.load();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-32" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;После восстановления: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-33" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.show();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-34" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="list.clear();" vertex="1">
+          <mxGeometry height="40" width="340" x="80" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-35" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return 0;" vertex="1">
+          <mxGeometry height="40" width="240" x="130" y="1750" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-36" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-37" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-38" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-39" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-40" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-41" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-42" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-43" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-44" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-45" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-46" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="590" />
+              <mxPoint x="20" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-47" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="420" />
+              <mxPoint x="520" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-48" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-49" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-50" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-51" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-52" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-53" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-54" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-55" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-56" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-57" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-58" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-59" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-60" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-61" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-62" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-63" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-64" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-65" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-66" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-67" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-68" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-69" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-70" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node::Node(const char* value)" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-71" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="data = new char[strlen(value) + 1];" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-72" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="strcpy(data, value);" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-73" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="next = nullptr;" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-74" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-75" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-76" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-77" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-78" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-79" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node::~Node()" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-80" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="delete[] data;" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-81" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-82" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-83" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-81">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-84" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="List::~List()" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-85" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="clear();" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-86" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-87" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-85">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-88" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-86">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-89" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="pushback(const char* value)" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-90" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node* temp = new Node(value);" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-91" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (head == nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="960" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-92" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="head = tail = temp;" vertex="1">
+          <mxGeometry height="40" width="240" x="580" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-93" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="tail-&gt;next = temp;" vertex="1">
+          <mxGeometry height="40" width="240" x="1340" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-94" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="tail = temp;" vertex="1">
+          <mxGeometry height="40" width="240" x="1340" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-95" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="++size;" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-96" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-97" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-98" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-99" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-92" value="1">
+          <mxGeometry relative="1" x="-0.303" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-100" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-93" value="0">
+          <mxGeometry relative="1" x="-0.5185" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-101" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-93" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-94">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-102" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-95">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-103" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-95">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1460" y="990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-104" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-96">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-105" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="pushfront(const char* value)" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-106" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node* temp = new Node(value);" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-107" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp-&gt;next = head;" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-108" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="head = temp;" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-109" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (tail == nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="960" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-110" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="tail = temp;" vertex="1">
+          <mxGeometry height="40" width="240" x="580" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-111" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="++size;" vertex="1">
+          <mxGeometry height="40" width="340" x="960" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-112" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="1010" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-113" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-106">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-114" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-106" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-107">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-115" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-108">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-116" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-109">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-117" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-110" value="1">
+          <mxGeometry relative="1" x="-0.303" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-118" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-111" value="0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1420" y="1320" />
+              <mxPoint x="1420" y="1510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-119" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-111">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="1510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-120" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-111" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-112">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-121" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="deleteKey(const char* key)" vertex="1">
+          <mxGeometry height="40" width="240" x="2410" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-122" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node* temp = head;" vertex="1">
+          <mxGeometry height="40" width="340" x="2360" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-123" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node* prev = nullptr;" vertex="1">
+          <mxGeometry height="40" width="340" x="2360" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-124" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="while (temp != nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="2360" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-125" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (strcmp(temp-&gt;data, key) == 0)" vertex="1">
+          <mxGeometry height="60" width="340" x="2360" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-126" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (prev == nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="2080" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-127" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="head = temp-&gt;next;" vertex="1">
+          <mxGeometry height="40" width="240" x="1600" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-128" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="prev-&gt;next = temp-&gt;next;" vertex="1">
+          <mxGeometry height="40" width="240" x="2550" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-129" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (temp == tail)" vertex="1">
+          <mxGeometry height="60" width="340" x="1980" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-130" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="tail = prev;" vertex="1">
+          <mxGeometry height="40" width="240" x="1600" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-131" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="delete temp;" vertex="1">
+          <mxGeometry height="40" width="340" x="1980" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-132" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="--size;" vertex="1">
+          <mxGeometry height="40" width="340" x="1980" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-133" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;Элемент удален.&quot; &lt;&lt; endl;" vertex="1">
+          <mxGeometry height="40" width="340" x="1980" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-134" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="1930" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-135" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;Элемент не найден.&quot; &lt;&lt; endl;" vertex="1">
+          <mxGeometry height="40" width="260" x="3060" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-266" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3200" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-136" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="120" x="3130" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-137" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="prev = temp;" vertex="1">
+          <mxGeometry height="40" width="260" x="2855" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-138" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp = temp-&gt;next;" vertex="1">
+          <mxGeometry height="40" width="260" x="2855" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-139" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-121" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-122">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-140" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-122" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-123">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-141" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-123" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-124">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-142" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-124" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-125" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-143" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-124" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-135" value="0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3050" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-144" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-125" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-126" value="1">
+          <mxGeometry relative="1" x="-0.8462" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-145" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-125" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-137" value="0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-146" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-138">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-147" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-124">
+          <mxGeometry relative="1" x="-0.6551" as="geometry">
+            <Array as="points">
+              <mxPoint x="3115" y="350" />
+              <mxPoint x="3070" y="350" />
+              <mxPoint x="3070" y="870" />
+              <mxPoint x="1600" y="870" />
+              <mxPoint x="1600" y="200" />
+              <mxPoint x="2360" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-148" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.483;entryY=-0.03;entryDx=0;entryDy=0;entryPerimeter=0;" target="52Cap860HpASKxSX78Sc-127" value="1">
+          <mxGeometry relative="1" x="-0.3289" as="geometry">
+            <Array as="points">
+              <mxPoint x="1715.9" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-149" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-128" value="0">
+          <mxGeometry relative="1" x="-0.7907" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-150" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-127" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-129">
+          <mxGeometry relative="1" x="-0.3704" as="geometry">
+            <Array as="points">
+              <mxPoint x="1720" y="440" />
+              <mxPoint x="2150" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-151" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-129">
+          <mxGeometry relative="1" x="-0.1967" as="geometry">
+            <Array as="points">
+              <mxPoint x="2670" y="440" />
+              <mxPoint x="2150" y="440" />
+            </Array>
+            <mxPoint x="2150" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-152" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-129" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-130" value="1">
+          <mxGeometry relative="1" x="-0.3448" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-153" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-129" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-131" value="0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2520" y="500" />
+              <mxPoint x="2520" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-154" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-131">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1720" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-155" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-131" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-132">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-156" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-132" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-133">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-157" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2150" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-158" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-135" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="52Cap860HpASKxSX78Sc-136">
+          <mxGeometry relative="1" x="-0.4833" as="geometry">
+            <mxPoint x="3180" y="180" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-159" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="addKFront(int k)" vertex="1">
+          <mxGeometry height="40" width="240" x="3650" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-160" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="List temp;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-161" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="for (int i = 0; i &lt; k; ++i)" vertex="1">
+          <mxGeometry height="60" width="340" x="3600" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-162" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="string value;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-163" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;Элемент &quot; &lt;&lt; i + 1 &lt;&lt; &quot;: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-164" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="getline(cin &gt;&gt; ws, value);" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-165" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp.pushback(value.c_str());" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-166" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (temp.head == nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="3600" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-167" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="4060" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-168" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp.tail-&gt;next = head;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-169" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="head = temp.head;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-170" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="if (tail == nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="3600" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-171" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="tail = temp.tail;" vertex="1">
+          <mxGeometry height="40" width="240" x="3290" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-172" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="size += temp.size;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-173" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp.head = nullptr;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-174" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp.tail = nullptr;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-175" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp.size = 0;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-176" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="3650" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-177" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-159" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-160">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-178" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-160" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-161">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-179" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-161" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-162">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-180" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-162" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-163">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-181" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-164">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-182" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-164" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-165">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-183" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-165" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-161">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3480" y="390" />
+              <mxPoint x="3480" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-184" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-161" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.492;entryY=0.011;entryDx=0;entryDy=0;entryPerimeter=0;" target="52Cap860HpASKxSX78Sc-166">
+          <mxGeometry relative="1" x="-0.2068" as="geometry">
+            <Array as="points">
+              <mxPoint x="4060" y="170" />
+              <mxPoint x="4060" y="430" />
+              <mxPoint x="3767.3" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-185" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-166" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-167" value="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-186" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-166" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="52Cap860HpASKxSX78Sc-168" value="0">
+          <mxGeometry relative="1" x="0.0408" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="3580" y="480" />
+              <mxPoint x="3580" y="570" />
+            </Array>
+            <mxPoint x="3470" y="485" as="sourcePoint" />
+            <mxPoint x="3460" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-187" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-168" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-169">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-188" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-169" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-170">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-189" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-170" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="52Cap860HpASKxSX78Sc-171" value="1">
+          <mxGeometry relative="1" x="0.1143" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-190" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-170" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-172" value="0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4060" y="680" />
+              <mxPoint x="4060" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-191" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-171" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-172">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-192" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-172" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-173">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-193" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-173" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-174">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-194" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-174" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-175">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-195" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-175" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-176">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-196" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="addKBack(int k)" vertex="1">
+          <mxGeometry height="40" width="240" x="3650" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-197" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="for (int i = 0; i &lt; k; ++i)" vertex="1">
+          <mxGeometry height="60" width="340" x="3600" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-198" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="string value;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-199" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;Элемент &quot; &lt;&lt; i + 1 &lt;&lt; &quot;: &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-200" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="getline(cin &gt;&gt; ws, value);" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-201" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="pushback(value.c_str());" vertex="1">
+          <mxGeometry height="40" width="340" x="3600" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-202" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="3650" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-203" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-196" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-197">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-204" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-198">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-205" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-198" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-199">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-206" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-199" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-200">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-207" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-200" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-201">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-208" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-197">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3480" y="1430" />
+              <mxPoint x="3480" y="1210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-209" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-202">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4060" y="1210" />
+              <mxPoint x="4060" y="1480" />
+              <mxPoint x="3770" y="1480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-210" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="show()" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-211" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node* temp = head;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-212" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="while (temp != nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="4700" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-213" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; temp-&gt;data &lt;&lt; &quot; -&gt; &quot;;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-214" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="temp = temp-&gt;next;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-215" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="cout &lt;&lt; &quot;NULL&quot; &lt;&lt; endl;" vertex="1">
+          <mxGeometry height="40" width="260" x="5090" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-216" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-217" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-210" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-211">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-218" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-211" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-212">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-219" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-212" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-213" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-220" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-213" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-214">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-221" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-214" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-212">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4600" y="300" />
+              <mxPoint x="4600" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-222" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-212" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-215" value="0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-223" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-215" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-216">
+          <mxGeometry relative="1" x="0.0925" as="geometry">
+            <Array as="points">
+              <mxPoint x="5390" y="170" />
+              <mxPoint x="5390" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-224" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="save()" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-225" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="ofstream file(&quot;list.txt&quot;);" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-226" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="for (Node* temp = head; temp != nullptr; temp = temp-&gt;next)" vertex="1">
+          <mxGeometry height="60" width="340" x="4700" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-227" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="file &lt;&lt; temp-&gt;data &lt;&lt; endl;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-228" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="file.close();" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-229" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-230" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-224" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-225">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-231" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-225" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-226">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-232" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-226" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-227">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-233" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-227" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-226">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4600" y="670" />
+              <mxPoint x="4600" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-234" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-226" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-228">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5200" y="590" />
+              <mxPoint x="5200" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-235" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-228" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-229">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-236" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="clear()" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-237" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="while (head != nullptr)" vertex="1">
+          <mxGeometry height="60" width="340" x="4700" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-238" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Node* temp = head;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-239" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="head = head-&gt;next;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-240" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="delete temp;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-241" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="tail = nullptr;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-242" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="size = 0;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-243" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-244" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-236" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-237">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-245" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-237" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-238" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-246" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-238" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-239">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-247" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-239" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-240">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-248" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-240" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-237">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4600" y="1100" />
+              <mxPoint x="4600" y="920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-249" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-237" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-241" value="0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5180" y="920" />
+              <mxPoint x="5180" y="1180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-250" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-241" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-242">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-251" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-242" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-243">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-252" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="load()" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-253" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="ifstream file(&quot;list.txt&quot;);" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-254" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="string value;" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-255" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="while (getline(file, value))" vertex="1">
+          <mxGeometry height="60" width="340" x="4700" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-256" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="pushback(value.c_str());" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-257" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="file.close();" vertex="1">
+          <mxGeometry height="40" width="340" x="4700" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-258" parent="1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="return;" vertex="1">
+          <mxGeometry height="40" width="240" x="4750" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-259" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-252" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-253">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-260" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-253" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-254">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-261" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-254" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-255">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-262" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-255" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="52Cap860HpASKxSX78Sc-256" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-263" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-256" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="52Cap860HpASKxSX78Sc-255">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4600" y="1590" />
+              <mxPoint x="4600" y="1510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-264" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-255" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="52Cap860HpASKxSX78Sc-257" value="0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5180" y="1510" />
+              <mxPoint x="5180" y="1670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52Cap860HpASKxSX78Sc-265" edge="1" parent="1" source="52Cap860HpASKxSX78Sc-257" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;" target="52Cap860HpASKxSX78Sc-258">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
